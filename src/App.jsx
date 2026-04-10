@@ -102,7 +102,7 @@ export default function App() {
   const [toast, setToast] = useState(null);
   const [form, setForm] = useState({
     carNumber: "", carColor: "흰색", carType: "",
-    location: "A구역", expectedLeaveTime: "",
+    location: "", expectedLeaveTime: "",
   });
 
   const intervalRef = useRef(null);
